@@ -60,10 +60,10 @@ The settings panel on the left:
 *   **Model:** CADENCE v3.2 / v3.1, BAST v2.1 / v2, RASTER v1.
 *   **Mode (CADENCE):** Standard, Lawless, or both.
 *   **Difficulties (CADENCE):** from Expert+ only up to all five.
-*   **Style (CADENCE):** map like a famous mapper, plus up to two style tags.
+*   **Note density (CADENCE):** a request for more or fewer notes; the model decides.
 *   **Encourage (CADENCE):** a gentle push towards arcs, chains or bombs; the model decides the rest.
-*   **Map:** environment, note density, Note Jump Speed (default 19.3), and walls, bombs, arcs, chains and lights on or off.
-*   **Back to AutoSaber after playing:** on by default.
+*   **Map:** environment, Note Jump Speed (default 19.3), and walls, bombs, arcs, chains and lights on or off.
+*   The CADENCE-only settings are greyed out when an older model is picked (those make Expert+ Standard).
 
 ## Future Plans
 
