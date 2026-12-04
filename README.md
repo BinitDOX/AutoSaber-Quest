@@ -62,7 +62,7 @@ The settings panel on the left:
 *   **Difficulties (CADENCE):** from Expert+ only up to all five.
 *   **Note density (CADENCE):** a request for more or fewer notes; the model decides.
 *   **Encourage (CADENCE):** a gentle push towards arcs, chains or bombs; the model decides the rest.
-*   **Map:** environment, Note Jump Speed (default 19.3), and walls, bombs, arcs, chains and lights on or off.
+*   **Map:** environment, Note Jump Speed (default 20), and walls, bombs, arcs, chains and lights on or off.
 *   The CADENCE-only settings are greyed out when an older model is picked (those make Expert+ Standard).
 
 ## Future Plans
