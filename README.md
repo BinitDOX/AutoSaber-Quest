@@ -29,6 +29,7 @@ Hey everyone! Welcome to AutoSaber. This project is a small technical experiment
     *   Search YouTube directly from the Beat Saber main menu.
     *   Pick a song, hit **Generate**, and watch your map being made.
 *   **Models:**
+    *   **CADENCE v3.3:** Notes locked to the beat by a rhythm model.
     *   **CADENCE v3.2 (Recommended):** Flow and timing. Best for Lawless.
     *   **CADENCE v3.1:** Wild Standard maps with arcs and chains.
     *   **BAST v2.1 / v2:** Fluid, chaotic, and reactive to vocals and bass drops.
@@ -57,7 +58,7 @@ Hey everyone! Welcome to AutoSaber. This project is a small technical experiment
 
 The settings panel on the left:
 
-*   **Model:** CADENCE v3.2 / v3.1, BAST v2.1 / v2, RASTER v1.
+*   **Model:** CADENCE v3.3 / v3.2 / v3.1, BAST v2.1 / v2, RASTER v1.
 *   **Mode (CADENCE):** Standard, Lawless, or both.
 *   **Difficulties (CADENCE):** from Expert+ only up to all five.
 *   **Note density (CADENCE):** a request for more or fewer notes; the model decides.
