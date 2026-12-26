@@ -1,10 +1,10 @@
 # AutoSaber for Beat Saber (Meta Quest)
 
-Generate Beat Saber maps instantly using AI, directly inside your headset! AutoSaber connects your Quest to a cloud AI that "listens" to any YouTube song and maps it for you: notes, arcs, chains, bombs, walls and a light show.
+Generate Beat Saber maps instantly using AI, directly inside your headset! AutoSaber connects your Quest to a cloud AI that "listens" to any song from YouTube or BeatSaver and maps it for you: notes, arcs, chains, bombs, walls and a light show.
 
 **Web App & Generator:** [AutoSaber Web Portal](https://auto-saber.vercel.app/)
 
-- **Current Version:** [2.0.0]
+- **Current Version:** [2.1.0]
 - **Compatible Beat Saber Version:** [1.40.8]
 
 ![Cover Image](cover.png)
@@ -26,14 +26,14 @@ Hey everyone! Welcome to AutoSaber. This project is a small technical experiment
 ## Features
 
 *   **In-Headset Generation:**
-    *   Search YouTube directly from the Beat Saber main menu.
+    *   Search YouTube or BeatSaver directly from the Beat Saber main menu.
     *   Pick a song, hit **Generate**, and watch your map being made.
 *   **Models:**
     *   **CADENCE v3.3:** Notes locked to the beat by a rhythm model.
     *   **CADENCE v3.2 (Recommended):** Flow and timing. Best for Lawless.
     *   **CADENCE v3.1:** Wild Standard maps with arcs and chains.
-    *   **BAST v2.1 / v2:** Fluid, chaotic, and reactive to vocals and bass drops.
-    *   **RASTER v1:** Rigid, <s>structured, safe</s>, reactive to instrumentals.
+    *   <s>**BAST v2.1 / v2:** Fluid, chaotic, and reactive to vocals and bass drops.</s>
+    *   <s>**RASTER v1:** Rigid, structured, safe, reactive to instrumentals.</s>
 *   **Seamless Multiplayer Sync:**
     *   Play your AI-generated maps with friends!
 *   **Highly Configurable:** see below.
@@ -46,29 +46,35 @@ Hey everyone! Welcome to AutoSaber. This project is a small technical experiment
 4.  Click **Sync to Beat Saber**.
 5.  Launch the game!
 
+## Your Free Account
+
+1.  Open [auto-saber.vercel.app](https://auto-saber.vercel.app/) and sign in with your Gmail.
+2.  Pick a username and a password. They're only for your Quest, so choose something easy to type.
+3.  In the mod, press **Sign in** and enter them. You stay signed in for a year.
+
+You get 10 free songs a day. A song over 5 minutes counts as 2, and the limit is 10 minutes. The day starts at midnight UTC.
+
 ## How to Use
 
 1.  On the Main Menu, click the new **AutoSaber** button.
-2.  Type a song name in the search bar. The first search wakes up the GPU, which takes a minute or two.
+2.  Sign in (only the first time), pick **YouTube** or **BeatSaver**, and type a song name.
 3.  Pick a song, check the card on the right, and click **Generate**.
-4.  Watch the progress on the card or in **Your Maps**.
+4.  Watch the progress in **Your Maps**. If all GPUs are busy, this can take several minutes. Keep the game open.
 5.  Click **Play** to jump straight into Solo mode!
 
 ## Configuration Options
 
 The settings panel on the left:
 
-*   **Model:** CADENCE v3.3 / v3.2 / v3.1, BAST v2.1 / v2, RASTER v1.
+*   **Model:** CADENCE v3.3 / v3.2 / v3.1, <s>BAST v2.1 / v2, RASTER v1</s>.
 *   **Mode (CADENCE):** Standard, Lawless, or both.
 *   **Difficulties (CADENCE):** from Expert+ only up to all five.
 *   **Note density (CADENCE):** a request for more or fewer notes; the model decides.
 *   **Encourage (CADENCE):** a gentle push towards arcs, chains or bombs; the model decides the rest.
 *   **Map:** environment, Note Jump Speed (default 20), and walls, bombs, arcs, chains and lights on or off.
-*   The CADENCE-only settings are greyed out when an older model is picked (those make Expert+ Standard).
 
 ## Future Plans
 
-*   **Lighting Model:** A trained AI light show to go with the maps.
 *   **Constraints Engine:** A post-processing system to automatically detect and fix parity errors, wrist-twisters, and vision blocks to make the AI maps rank-quality.
 
 ## Credits
